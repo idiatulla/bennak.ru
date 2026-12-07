@@ -1061,6 +1061,7 @@ var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false
 	});
 	L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 		maxZoom: 19,
+		referrerPolicy: 'strict-origin-when-cross-origin',
 		attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
 	}).addTo(map);
 	var pinIcon = L.divIcon({
